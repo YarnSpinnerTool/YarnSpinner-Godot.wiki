@@ -1,4 +1,4 @@
-To get started, after you have followed the steps in [Installation](./Installation), create a YarnProject. You will [typically only need one YarnProject](https://docs.yarnspinner.dev/using-yarnspinner-with-unity/faq#how-many-yarn-files-should-i-have-can-my-entire-game-be-in-one-project-or-script-or-one-project-per) for your Godot project.  You can do this by clicking a folder in the Filesystem panel and click New Resource, selecting YarnProject as the type. 
+To get started, after you have followed the steps in [Installation](./Installation), create a YarnProject. You will [typically only need one YarnProject](https://docs.yarnspinner.dev/using-yarnspinner-with-unity/faq#how-many-yarn-files-should-i-have-can-my-entire-game-be-in-one-project-or-script-or-one-project-per) for your Godot project.  This can be done by clicking a folder in the Filesystem panel and click New Resource, selecting YarnProject as the type. 
 
 You can follow [this documentation](https://docs.yarnspinner.dev/getting-started/writing-in-yarn) to learn about writing `.yarn` scripts. I suggest reading through the introductory sections of this document to get a sense of the syntax and capabilities of the Yarn scripting language.
 
@@ -10,7 +10,7 @@ So for instance you can create this setup:
 res://art/Arthur.yarn // MyYarnProject will NOT include this file as it is in a directory above the YarnProject
 res://dialogue/MyYarnProject.tres
 res://dialogue/GameIntro.yarn  // MyYarnProject will include this file
-res://dialogue/level2/merchants/Dan.yarn // MyYarnProject will include this file
+res://dialogue/level2/merchants/Dan.yarn // MyYarnProject will also include this file
 ```
 
 You can integrate the story in your .yarn scripts with your C# code in several ways. These all work the same way as they do in YarnSpinner-Unity.
@@ -20,4 +20,4 @@ You can integrate the story in your .yarn scripts with your C# code in several w
 
 This repository also comes with a few default [dialogue views](https://docs.yarnspinner.dev/using-yarnspinner-with-unity/components/dialogue-view). These will do the basics for you of displaying lines and options in Godot UI components.
 
-The [samples](./Samples) in this repository give an example of how to set up a scene in Godot with the necessary views. You can try out the DefaultDialogueSystem.tscn sample file in the Scenes/ directory as a base of your own view. In the likely event you want to change the look and feel of this provided UI, you may be able to accomplish this just by theming and rearranging the components. For more powerful customization, I suggest basing your own view on the provided samples. For instance you may want to integrate custom text animations, font changes, and so on into your custom view. See [Creating Custom Dialogue Views](https://docs.yarnspinner.dev/using-yarnspinner-with-unity/components/dialogue-view/custom-dialogue-views). Keep in mind you can also write smaller, single-purpose views, such as a dialogue view that reads each line of dialogue, checks for a `#portrait:` metadata tag on the line, and if it is present, and sets the appropriate dialogue portrait texture. 
+The [samples](./Samples) in this repository give an example of how to set up a scene in Godot with the necessary views. You can try out the DefaultDialogueSystem.tscn sample file in the Scenes/ directory as a base of your own view. In the likely event you want to change the look and feel of this provided UI, you may be able to accomplish this just by theming and rearranging the components. For more customization, consider basing your view on the provided samples. You might want to include custom text animations, font changes, etc., in your custom view. See [Creating Custom Dialogue Views](https://docs.yarnspinner.dev/using-yarnspinner-with-unity/components/dialogue-view/custom-dialogue-views). Keep in mind you can also write smaller, single-purpose views, such as a dialogue view that reads each line of dialogue, checks for a `#portrait:` metadata tag on the line, and if it is present, and sets the appropriate dialogue portrait texture. 
