@@ -12,6 +12,7 @@ res://dialogue/MyYarnProject.tres
 res://dialogue/GameIntro.yarn  // MyYarnProject will include this file
 res://dialogue/level2/merchants/Dan.yarn // MyYarnProject will also include this file
 ```
+All the yarn files in your project are compiled into a Yarn Program whenever you edit your .yarn files, and when press "Re-compile Scripts in Project" button in the YarnProject inspector.
 
 # Integrating with Your C# Code 
 
@@ -27,6 +28,9 @@ This repository also comes with a few default [dialogue views](https://docs.yarn
 The [samples](./Samples) in this repository give an example of how to set up a scene in Godot with the necessary views. You can try out the DefaultDialogueSystem.tscn sample file in the Scenes/ directory as a base of your own view. In the likely event you want to change the look and feel of this provided UI, you may be able to accomplish this just by theming and rearranging the components. For more customization, consider basing your view on the provided samples. You might want to include custom text animations, font changes, etc., in your custom view. See [Creating Custom Dialogue Views](https://docs.yarnspinner.dev/using-yarnspinner-with-unity/components/dialogue-view/custom-dialogue-views). Keep in mind you can also write smaller, single-purpose views, such as a dialogue view that reads each line of dialogue, checks for a `#portrait:` metadata tag on the line, and if it is present, and sets the appropriate dialogue portrait texture. 
 
 # Localization 
+
+
+You should periodically press the "Add Line Tags To Scripts" button on your YarnProject inspector to auto-generate [unique IDs](https://docs.yarnspinner.dev/getting-started/writing-in-yarn/tags-metadata#line) for your lines. This will allow YarnSpinner to correlate lines across languages.
 
 Your dialogue will work by default in the base language you write your .yarn files in. In order to assist in the task of localizing your dialogue, you can register language codes by clicking this "Add" button on the inspector of your YarnProject: 
 
