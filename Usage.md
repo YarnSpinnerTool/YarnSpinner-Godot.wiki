@@ -25,3 +25,13 @@ You can integrate the story in your .yarn scripts with your C# code in several w
 This repository also comes with a few default [dialogue views](https://docs.yarnspinner.dev/using-yarnspinner-with-unity/components/dialogue-view). These will do the basics for you of displaying lines and options in Godot UI components.
 
 The [samples](./Samples) in this repository give an example of how to set up a scene in Godot with the necessary views. You can try out the DefaultDialogueSystem.tscn sample file in the Scenes/ directory as a base of your own view. In the likely event you want to change the look and feel of this provided UI, you may be able to accomplish this just by theming and rearranging the components. For more customization, consider basing your view on the provided samples. You might want to include custom text animations, font changes, etc., in your custom view. See [Creating Custom Dialogue Views](https://docs.yarnspinner.dev/using-yarnspinner-with-unity/components/dialogue-view/custom-dialogue-views). Keep in mind you can also write smaller, single-purpose views, such as a dialogue view that reads each line of dialogue, checks for a `#portrait:` metadata tag on the line, and if it is present, and sets the appropriate dialogue portrait texture. 
+
+# Localization 
+
+Your dialogue will work by default in the base language you write your .yarn files in. In order to assist in the task of localizing your dialogue, you can register language codes by clicking this "Add" button on the inspector of your YarnProject: 
+
+![image](https://github.com/dogboydog/YarnDonut/assets/9920963/588b24a6-3cfd-46a2-93c4-5ae1b683c534)
+
+Then choose a path where the localization CSV for this language will live, such as `res://localization/ja.csv`. Whenever you click on the "Update Localizations" button on your YarnProject inspector, these CSVs will be created (or updated if they already exist). The base language dialogue is included in the `original` column, and by filling in the `text` column of the CSV for that language, and clicking the "Update Localizations" button again,  YarnDonut will generate .translation files. You can then add these .translation files to autoload in your project settings, or load them on demand at runtime when switching languages. Whenever the base language text of a line changes,  if you click the "Update Localizations" button,  `(NEEDS UPDATED)` will be added to the `text` column of that line's CSV row. YarnDonut will mark these CSVs as "Keep File (No Import)" in Godot because they are not of the format used by Godot in its localization CSV files, so Godot should not attempt to import them. 
+
+Related: https://docs.godotengine.org/en/3.6/tutorials/i18n/internationalizing_games.html
