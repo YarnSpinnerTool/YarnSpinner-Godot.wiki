@@ -1,0 +1,23 @@
+To get started, after you have followed the steps in [Installation](./Installation), create a YarnProject. You will [typically only need one YarnProject](https://docs.yarnspinner.dev/using-yarnspinner-with-unity/faq#how-many-yarn-files-should-i-have-can-my-entire-game-be-in-one-project-or-script-or-one-project-per) for your Godot project.  You can do this by clicking a folder in the Filesystem panel and click New Resource, selecting YarnProject as the type. 
+
+You can follow [this documentation](https://docs.yarnspinner.dev/getting-started/writing-in-yarn) to learn about writing `.yarn` scripts. I suggest reading through the introductory sections of this document to get a sense of the syntax and capabilities of the Yarn scripting language.
+
+One difference between YarnDonut and prior versions of YarnSpinner in Unity is that you do not have to manually add .yarn scripts to the YarnProject one-by-one. Instead, the YarnProject will search for all .yarn files in the directory to which you have saved it, and any child/descendant directories. 
+
+So for instance you can create this setup: 
+
+```
+res://art/Arthur.yarn // MyYarnProject will NOT include this file as it is in a directory above the YarnProject
+res://dialogue/MyYarnProject.tres
+res://dialogue/GameIntro.yarn  // MyYarnProject will include this file
+res://dialogue/level2/merchants/Dan.yarn // MyYarnProject will include this file
+```
+
+You can integrate the story in your .yarn scripts with your C# code in several ways. These all work the same way as they do in YarnSpinner-Unity.
+
+* [Commands and Functions](https://docs.yarnspinner.dev/using-yarnspinner-with-unity/creating-commands-functions) Define a command in C# to trigger a method with no return value. You can do this by calling dialogueRunner.AddCommandHandler("CommandName", MethodName) or by adding the `[YarnCommand]` attribute to a method. If you make a command method with an `async Task` signature, YarnDonut will `await` for the Task to complete before proceeding with your story.  Similarly you can define a yarn function, which differs from a command in that it can return a value. This is useful for example for calculating number, boolean, or string values using your C# game logic.
+* [Variable Storage](https://docs.yarnspinner.dev/using-yarnspinner-with-unity/components/variable-storage) The samples in this repository use the default InMemoryVariableStorage, which is sufficient if none of the values in your Yarn story need to persist after the scene is unloaded. You can also [make a custom variable storage](https://docs.yarnspinner.dev/using-yarnspinner-with-unity/components/variable-storage/custom-variable-storage) if you want to automatically save/load the story values to your game's save data, make C# variable values available as $variables, or otherwise introduce custom behavior surrounding $variables in yarn. 
+
+This repository also comes with a few default [dialogue views](https://docs.yarnspinner.dev/using-yarnspinner-with-unity/components/dialogue-view). These will do the basics for you of displaying lines and options in Godot UI components.
+
+The [samples](./Samples) in this repository give an example of how to set up a scene in Godot with the necessary views. You can try out the DefaultDialogueSystem.tscn sample file in the Scenes/ directory as a base of your own view. In the likely event you want to change the look and feel of this provided UI, you may be able to accomplish this just by theming and rearranging the components. For more powerful customization, I suggest basing your own view on the provided samples. For instance you may want to integrate custom text animations, font changes, and so on into your custom view. See [Creating Custom Dialogue Views](https://docs.yarnspinner.dev/using-yarnspinner-with-unity/components/dialogue-view/custom-dialogue-views). Keep in mind you can also write smaller, single-purpose views, such as a dialogue view that reads each line of dialogue, checks for a `#portrait:` metadata tag on the line, and if it is present, and sets the appropriate dialogue portrait texture. 
