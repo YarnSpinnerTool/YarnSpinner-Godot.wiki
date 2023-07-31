@@ -36,6 +36,7 @@ Your dialogue will work by default in the base language you write your .yarn fil
 
 ![image](https://github.com/dogboydog/YarnDonut/assets/9920963/588b24a6-3cfd-46a2-93c4-5ae1b683c534)
 
+A popup will appear for your to enter the locale code for the new language. For example, `ja`. 
 Then choose a path where the localization CSV for this language will live, such as `res://localization/ja.csv`. Whenever you click on the "Update Localizations" button on your YarnProject inspector, these CSVs will be created (or updated if they already exist). The base language dialogue is included in the `original` column, and by filling in the `text` column of the CSV for that language, and clicking the "Update Localizations" button again,  YarnDonut will generate .translation files. You can then add these .translation files to autoload in your project settings, or load them on demand at runtime when switching languages. Whenever the base language text of a line changes,  if you click the "Update Localizations" button,  `(NEEDS UPDATED)` will be added to the `text` column of that line's CSV row. YarnDonut will mark these CSVs as "Keep File (No Import)" in Godot because they are not of the format used by Godot in its localization CSV files, so Godot should not attempt to import them. 
 
 Related: https://docs.godotengine.org/en/3.6/tutorials/i18n/internationalizing_games.html
