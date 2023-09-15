@@ -11,3 +11,13 @@ The space sample is a simple dialogue sample which shows a player sprite moving 
 # Visual Novel
 
 This is an example of a dialogue-focused game such as a visual novel, which animates sprites and plays sound effects and music to reinforce the dramatic thrust of the scene. It does so by use of Yarn Commands.  It also displays a demonstration of how to set up localization for a base language (in this case, English) and two other languages. Please note that this sample uses a very rough machine translation so the Japanese and Spanish text may not be correct.
+
+https://github.com/dogboydog/YarnDonut/assets/9920963/3eecbe38-65e5-4130-a838-8154405df013
+
+## ASSET CREDITS
+
+The assets included in this example project are:
+
+    Visual Novel Tutorial Set (public domain) https://opengameart.org/content/visual-novel-tutorial-set
+    Lovely Piano Song by Rafael Krux (public domain) https://freepd.com/
+    Comic Game Loop - Mischief by Kevin MacLeod (public domain) https://freepd.com/
