@@ -5,7 +5,7 @@ You then write your dialogue .yarn files throughout your Godot project. The .yar
 
 You can follow [this documentation](https://docs.yarnspinner.dev/getting-started/writing-in-yarn) to learn about writing `.yarn` scripts. I suggest reading through the introductory sections of this document to get a sense of the syntax and capabilities of the Yarn scripting language.
 
-One difference between YarnDonut and prior versions of YarnSpinner in Unity is that you do not have to manually add .yarn scripts to the YarnProject one-by-one. Instead, the YarnProject will search for all .yarn files in the directory to which you have saved it, and any child/descendant directories. 
+The YarnProject will search for all .yarn files in the directory to which you have saved it, and any child/descendant directories.  It is not necessary to manually associate a .yarn file with your project. 
 
 So for instance you can create this setup: 
 
