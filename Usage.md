@@ -1,5 +1,8 @@
 To get started, after you have followed the steps in [Installation](./Installation), create a YarnProject. You will [typically only need one YarnProject](https://docs.yarnspinner.dev/using-yarnspinner-with-unity/faq#how-many-yarn-files-should-i-have-can-my-entire-game-be-in-one-project-or-script-or-one-project-per) for your Godot project.  This can be done by clicking a folder in the Filesystem panel and click New Resource, selecting YarnProject as the type. 
 
+You then write your dialogue .yarn files throughout your Godot project. See [here](https://github.com/dogboydog/YarnDonut/blob/develop/Samples/VisualNovel/Dialogue/VNExampleDialogue.yarn) for an example Yarn script used in one of the samples.
+
+
 You can follow [this documentation](https://docs.yarnspinner.dev/getting-started/writing-in-yarn) to learn about writing `.yarn` scripts. I suggest reading through the introductory sections of this document to get a sense of the syntax and capabilities of the Yarn scripting language.
 
 One difference between YarnDonut and prior versions of YarnSpinner in Unity is that you do not have to manually add .yarn scripts to the YarnProject one-by-one. Instead, the YarnProject will search for all .yarn files in the directory to which you have saved it, and any child/descendant directories. 
