@@ -3,7 +3,7 @@ To get started, after you have followed the steps in [Installation](./Installati
 You then write your dialogue .yarn files throughout your Godot project. The .yarn scripts control the flow of your dialogue. See [here](https://github.com/dogboydog/YarnDonut/blob/develop/Samples/VisualNovel/Dialogue/VNExampleDialogue.yarn) for an example Yarn script used in one of the samples.
 
 
-You can follow [this documentation](https://docs.yarnspinner.dev/getting-started/writing-in-yarn) to learn about writing `.yarn` scripts. I suggest reading through the introductory sections of this document to get a sense of the syntax and capabilities of the Yarn scripting language.
+You can follow [this documentation](https://docs.yarnspinner.dev/getting-started/writing-in-yarn) to learn about writing `.yarn` scripts. I suggest reading through the introductory sections of this link to get a sense of the syntax and capabilities of the Yarn scripting language.
 
 The YarnProject will search for all .yarn files in the directory to which you have saved it, and any child/descendant directories.  It is not necessary to manually associate a .yarn file with your project. 
 
