@@ -1,6 +1,6 @@
 ## Installation
 
-Copy the `addons/` directory to your project. This plugin requires some .dll dependencies which are delivered in the `addons/YarnDonut/Runtime/DLLs` directory. In order to compile your project with YarnDonut, add the following line to your Godot Mono project's `.csproj` file somewhere inside the <Project> tag (but not inside an ItemGroup or PropertyGroup) 
+Copy the `addons/` directory to your project. This plugin requires some .dll dependencies which are delivered in the `addons/YarnDonut/Runtime/DLLs` directory. In order to compile your project with YarnDonut, add the following line to your Godot Mono project's `.csproj` file somewhere inside the `<Project>` tag (but not inside an ItemGroup or PropertyGroup) 
 
 `  <Import Project="addons\YarnDonut\YarnDonut.props" />`
 
