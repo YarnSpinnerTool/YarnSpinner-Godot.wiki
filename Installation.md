@@ -6,4 +6,6 @@ Copy the `addons/` directory to your project. This plugin requires some .dll dep
 
 This will add references to all of YarnDonut's dependencies to your C# project. 
 
-Build your Godot project's C# solution, and then enable the plugin in Project > Project Settings > Plugins, checking Enabled next to YarnDonut. One aspect to be aware of in Godot is that if the C# code for a plugin is not built when you open the Godot editor, the plugin in question will be automatically disabled, and you must re-enable it manually after building. 
+Build your Godot project's C# solution, and then enable the plugin in Project > Project Settings > Plugins, checking Enabled next to YarnDonut.
+
+Note: In Godot, if the C# code for a plugin is not built when you open the Godot editor, the plugin in question will be automatically disabled, and you must re-enable it manually after building. 
